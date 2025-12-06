@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft Academy - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">CodeCraft Academy</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Contact Us</h1>
+        <p>Have questions? Ready to enroll? Fill out the form below.</p>
+
+        <div
+            style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); max-width: 800px; margin: 2rem auto;">
+            <form action="#" method="POST">
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="fullname" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Full
+                        Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Father Looks" required>
+                </div>
+
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 250px;">
+                        <label for="email" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Email
+                            Address:</label>
+                        <input type="email" id="email" name="email" placeholder="Fatherlooks@example.com" required>
+                    </div>
+                    <div style="flex: 1; min-width: 250px;">
+                        <label for="phone" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Phone
+                            Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+245 748-082-906">
+                    </div>
+                </div>
+
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="password" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Create a
+                        Password (for student portal):</label>
+                    <input type="password" id="password" name="password" placeholder="********">
+                </div>
+
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Preferred Learning
+                        Mode:</label>
+                    <div>
+                        <input type="radio" id="online" name="mode" value="online" checked>
+                        <label for="online" style="margin-right: 1rem;">Online</label>
+
+                        <input type="radio" id="hybrid" name="mode" value="hybrid">
+                        <label for="hybrid" style="margin-right: 1rem;">Hybrid</label>
+
+                        <input type="radio" id="onsite" name="mode" value="onsite">
+                        <label for="onsite">On-site Campus</label>
+                    </div>
+                </div>
+
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Interests:</label>
+                    <div>
+                        <input type="checkbox" id="frontend" name="interests" value="frontend">
+                        <label for="frontend" style="margin-right: 1rem;">Front-end Development</label>
+
+                        <input type="checkbox" id="backend" name="interests" value="backend">
+                        <label for="backend" style="margin-right: 1rem;">Back-end Development</label>
+
+                        <input type="checkbox" id="design" name="interests" value="design">
+                        <label for="design">UI/UX Design</label>
+                    </div>
+                </div>
+
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="course" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Select a
+                        Course:</label>
+                    <select id="course" name="course">
+                        <option value="" disabled selected>-- Choose a course --</option>
+                        <option value="web101">WEB101 - Intro to HTML5</option>
+                        <option value="web102">WEB102 - Mastering CSS3</option>
+                        <option value="web103">WEB103 - JavaScript Fundamentals</option>
+                    </select>
+                </div>
+
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="message" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Message /
+                        Questions:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals..."></textarea>
+                </div>
+
+
+                <div style="display: flex; gap: 1rem;">
+                    <button type="submit" class="btn" style="border: none; cursor: pointer;">Submit Application</button>
+                    <button type="reset" class="btn"
+                        style="background-color: #64748b; border: none; cursor: pointer;">Reset Form</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CodeCraft Academy. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

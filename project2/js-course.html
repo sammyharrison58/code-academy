@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft Academy - JavaScript Course</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .bar-graph {
+            display: flex;
+            align-items: flex-end;
+            height: 300px;
+            gap: 1rem;
+            padding: 1rem;
+            border-bottom: 2px solid #cbd5e1;
+            border-left: 2px solid #cbd5e1;
+            margin-top: 2rem;
+            background: white;
+            border-radius: 4px;
+        }
+
+        .bar-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            height: 100%;
+        }
+
+        .bar {
+            width: 100%;
+            background-color: #f7df1e;
+            border-radius: 4px 4px 0 0;
+            transition: height 1s ease-out;
+            position: relative;
+        }
+
+        .bar:hover {
+            opacity: 0.8;
+        }
+
+        .bar-label {
+            margin-top: 0.5rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+
+        .bar-value {
+            position: absolute;
+            top: -25px;
+            width: 100%;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">CodeCraft Academy</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>JavaScript Fundamentals</h1>
+        <p>Breath life into your web pages with the programming language of the web.</p>
+
+        <div style="margin-top: 2rem; display: flex; gap: 2rem; flex-wrap: wrap;">
+            <div style="flex: 2; min-width: 300px;">
+                <h2>Course Overview</h2>
+                <p>JavaScript is essential for modern web development. This course covers variables, functions, DOM
+                    manipulation, and introductory ES6 features.</p>
+
+                <div style="margin-top: 2rem;">
+                    <h3>JavaScript in 100 Seconds</h3>
+                    <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 0.5rem;">A high-intensity intro to JS.
+                    </p>
+
+                    <iframe width="100%" height="365" src="https://www.youtube.com/embed/DHjqpvDnNGE"
+                        title="JavaScript in 100 Seconds" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                        style="border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);"></iframe>
+
+                    <div class="bar-graph">
+                        <div class="bar-container">
+                            <div class="bar" style="height: 60%; background-color: #94a3b8;">
+                                <span class="bar-value">60%</span>
+                            </div>
+                            <span class="bar-label">2022</span>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar" style="height: 75%; background-color: #cbd5e1;">
+                                <span class="bar-value">75%</span>
+                            </div>
+                            <span class="bar-label">2023</span>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar" style="height: 92%;">
+                                <span class="bar-value">92%</span>
+                            </div>
+                            <span class="bar-label">2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                style="flex: 1; min-width: 250px; background: white; padding: 1.5rem; border-radius: 8px; height: fit-content; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+                <h3>Course Details</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Duration:</strong> 8 Weeks</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Level:</strong> Advanced</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Prerequisites:</strong> HTML & CSS</li>
+                    <li style="margin-bottom: 1rem;"><strong>Price:</strong> Included in all plans</li>
+                </ul>
+                <a href="contact.html" class="btn" style="width: 100%; text-align: center;">Enroll Now</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CodeCraft Academy. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

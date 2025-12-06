@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft Academy - Teachers</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .teacher-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .teacher-card {
+            background-color: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .teacher-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .teacher-img {
+            width: 100%;
+            height: 250px;
+            background-color: #cbd5e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #64748b;
+            font-size: 1.2rem;
+        }
+
+        .teacher-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .teacher-name {
+            color: #1e293b;
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .teacher-role {
+            color: #2563eb;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .social-link {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .social-link:hover {
+            color: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">CodeCraft Academy</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Meet Our Instructors</h1>
+        <p>Learn from the best in the industry.</p>
+
+        <div class="teacher-grid">
+            <div class="teacher-card">
+                <div>
+                    <center> <img src="images/hero.png" alt="About Us Image"
+                            style="max-width: 70%; max-height: 80%; border-radius: 8px;"></center>
+                </div>
+                <div class="teacher-info">
+                    <div class="teacher-name">Father Looks</div>
+                    <div class="teacher-role">Senior Web Developer</div>
+                    <p>Expert in HTML5, CSS3, and Accessibility standards.</p>
+                    <div class="social-links" style="margin-top: 1rem;">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="teacher-card">
+                <div>
+                    <center> <img src="images/hero.png" alt="About Us Image"
+                            style="max-width: 70%; max-height: 80%; border-radius: 8px;"></center>
+                </div>
+                <div class="teacher-info">
+                    <div class="teacher-name">Michael peace</div>
+                    <div class="teacher-role">JavaScript Guru</div>
+                    <p>10+ years of experience in Frontend and Node.js.</p>
+                    <div class="social-links" style="margin-top: 1rem;">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="teacher-card">
+                <div>
+                    <center> <img src="images/hero.png" alt="About Us Image"
+                            style="max-width: 70%; max-height: 80%; border-radius: 8px;"></center>
+                </div>
+                <div class="teacher-info">
+                    <div class="teacher-name">Jessica Alverez</div>
+                    <div class="teacher-role">UI/UX Designer</div>
+                    <p>Passionate about creating beautiful user experiences.</p>
+                    <div class="social-links" style="margin-top: 1rem;">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CodeCraft Academy. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
